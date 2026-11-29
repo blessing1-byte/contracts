@@ -20,3 +20,4 @@ export { UserRole } from "./types/auth/userRoles.js";
 
 //outbox event type
 export { Events } from "./types/events_outbox/event_type.js";
+export { TOPICS } from "./events/kafkaTopics.js";
