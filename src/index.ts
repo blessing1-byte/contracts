@@ -21,3 +21,40 @@ export { UserRole } from "./types/auth/userRoles.js";
 //outbox event type
 export { Events } from "./types/events_outbox/event_type.js";
 export { TOPICS } from "./events/kafkaTopics.js";
+
+//ticket service
+//ticket types
+export { TicketCategories } from "./types/ticket/ticketTypes.js";
+
+export { TicketPriority } from "./types/ticket/ticketTypes.js";
+
+export { TicketStatus } from "./types/ticket/ticketTypes.js";
+
+export { Tickets } from "./types/ticket/ticketTypes.js";
+
+//ticket requests
+
+export { CreateTicket } from "./api/ticket/request/create.ticket.js";
+
+export { UpdateTicket } from "./api/ticket/request/update.ticket.js";
+
+export { AssignAgent } from "./api/ticket/request/assign.agent.js";
+
+export { UpdateTicketStatus } from "./api/ticket/request/update.ticket.status.js";
+
+export { ReassignAgentRequest } from "./api/ticket/request/reassignAgent.js";
+
+//ticket response
+export { CreateTicketResponse } from "./api/ticket/response/createTicket.response.js";
+
+export { UpdateTicketResponse } from "./api/ticket/response/updateTicket.response.js";
+
+export { AssignAgentResponse } from "./api/ticket/response/assignAgent.response.js";
+
+export { ReassignAgentResponse } from "./api/ticket/response/reassignAgent.response.js";
+
+//ticket events
+export { TicketCreatedEvent } from "./events/tickets/ticketEvents.js";
+export { TicketAssignedEvent } from "./events/tickets/ticketEvents.js";
+export { TicketStatusUpdatedEvent } from "./events/tickets/ticketEvents.js";
+export { TicketUpdatedEvent } from "./events/tickets/ticketEvents.js";
