@@ -58,3 +58,6 @@ export { TicketCreatedEvent } from "./events/tickets/ticketEvents.js";
 export { TicketAssignedEvent } from "./events/tickets/ticketEvents.js";
 export { TicketStatusUpdatedEvent } from "./events/tickets/ticketEvents.js";
 export { TicketUpdatedEvent } from "./events/tickets/ticketEvents.js";
+
+//ticket id param
+export { TicketParams } from "./api/ticket/request/ticketParams.js";
