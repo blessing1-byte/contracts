@@ -22,6 +22,18 @@ export { UserRole } from "./types/auth/userRoles.js";
 export { Events } from "./types/events_outbox/event_type.js";
 export { TOPICS } from "./events/kafkaTopics.js";
 
+//product service
+export { CreateProductRequest } from "./api/products/request/create.product.js";
+export { CreateProductResponse } from "./api/products/response/createProduct.response.js";
+export { ProductCreatedEvent } from "./events/products/productEvents.js";
+export { ProductCreatedPayload } from "./events/products/productEventsPayload.js";
+export {
+  Product,
+  ProductDimensions,
+  ProductImage,
+  ProductStatus,
+} from "./types/products/Product.js";
+
 //ticket service
 //ticket types
 export { TicketCategories } from "./types/ticket/ticketTypes.js";
@@ -65,3 +77,4 @@ export { ListUserTickets } from "./api/ticket/response/listUserTicket.js";
 export { GetTicketById } from "./api/ticket/response/listUserTicket.js";
 
 export * as productDetails from "./types/products/Product.js";
+export * as repositoryInput from "./types/products/repository.input.js";
